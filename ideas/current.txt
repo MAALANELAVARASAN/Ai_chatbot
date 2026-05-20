@@ -1,0 +1,15 @@
+User
+ ↓
+Streamlit Frontend
+ ↓
+FastAPI Backend
+ ↓
+response.py
+ ↓
+embeddings.py
+ ↓
+retrieval.py
+ ↓
+Best Matching FAQ
+ ↓
+Response Returned
